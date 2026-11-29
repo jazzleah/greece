@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 180" role="img" aria-labelledby="title description">
+  <title id="title">Greek language</title>
+  <desc id="description">Greek alphabet letters Alpha and Omega above the word Ellinika.</desc>
+  <rect width="640" height="180" rx="8" fill="#dce8e7"/>
+  <text x="42" y="111" fill="#1f4b63" font-family="Georgia,serif" font-size="88">Αα Ωω</text>
+  <path d="M350 37v106" stroke="#b79a67" stroke-width="2"/>
+  <text x="382" y="89" fill="#172421" font-family="Georgia,serif" font-size="36">Ελληνικά</text>
+  <text x="385" y="122" fill="#52645f" font-family="Arial,sans-serif" font-size="15" letter-spacing="2">GREEK</text>
+</svg>
